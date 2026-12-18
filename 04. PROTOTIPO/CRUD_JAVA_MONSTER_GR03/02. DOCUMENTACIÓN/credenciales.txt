@@ -1,0 +1,18 @@
+SIGH GR03 - TALLER CRUD DE DEPARTAMENTOS EN JAVA CON MONGODB
+============================================================
+
+Conexion MongoDB por defecto:
+  mongodb://localhost:27017/SIGH_GR3
+  (Configurable con la variable de entorno SIGH_MONGO_URI)
+
+Puerto de la aplicacion:
+  http://localhost:8090
+
+Ejecucion local:
+  cd "04. PROTOTIPO\CRUD_JAVA_MONSTER_GR03\01. APLICATIVO\MONGODB_JAVA_GR03"
+  .\mvnw.cmd spring-boot:run
+
+Credenciales de prueba (clave para ambos: Sigh2026):
+  Usuario      Clave      Persona       Perfil   Permiso CRUD Departamentos (DEP)
+  demo.sigh    Sigh2026   Ana Ejemplo   ADM      Si (acceso completo al CRUD)
+  luis.mora    Sigh2026   Luis Mora     ENF      No (solo vista de perfil y opciones)

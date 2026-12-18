@@ -1,0 +1,28 @@
+[
+{
+  "_id": "U00001",
+  "SEUSU_USUARI": "demo.sigh",
+  "SEUSU_HASHCL": "c4670d723a6334e6c55813cd5c87efcf5514c7913449105048877cb6f1938138",
+  "SEUSU_INTFAL": 0,
+  "SEUSU_FECCRE": {
+    "$date": "2026-12-16T13:16:01.845Z"
+  },
+  "SEUSU_PIEFIR": "Ana Ejemplo - Administracion",
+  "PEPER_CODIGO": "P00001",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Usuario"
+},
+{
+  "_id": "U00002",
+  "SEUSU_USUARI": "luis.mora",
+  "SEUSU_HASHCL": "c4670d723a6334e6c55813cd5c87efcf5514c7913449105048877cb6f1938138",
+  "SEUSU_INTFAL": 0,
+  "SEUSU_FECCRE": {
+    "$date": "2026-12-16T13:16:01.855Z"
+  },
+  "SEUSU_PIEFIR": "Luis Mora - Emergencia",
+  "PEPER_CODIGO": "P00002",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Usuario"
+}
+]

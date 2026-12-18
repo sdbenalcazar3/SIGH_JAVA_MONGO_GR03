@@ -1,0 +1,8 @@
+[
+{
+  "_id": "SG",
+  "SESIS_NOMBRE": "Sistema de Gestion Hospitalaria",
+  "SESIS_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Sistema"
+}
+]

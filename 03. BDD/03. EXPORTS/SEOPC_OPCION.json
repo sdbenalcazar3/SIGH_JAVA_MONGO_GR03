@@ -1,0 +1,35 @@
+[
+{
+  "_id": "AGE",
+  "SEOPC_MODULO": "Atencion",
+  "SEOPC_OPERAC": "Consulta",
+  "SEOPC_ACTIVO": true,
+  "SEOPC_NOMBRE": "Agenda de turnos",
+  "SEOPC_DESCRI": "Consulta de la agenda de turnos",
+  "SESIS_CODIGO": "SG",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Opcion"
+},
+{
+  "_id": "DEP",
+  "SEOPC_MODULO": "Personal",
+  "SEOPC_OPERAC": "Mantenimiento",
+  "SEOPC_ACTIVO": true,
+  "SEOPC_NOMBRE": "Departamentos",
+  "SEOPC_DESCRI": "Consulta, registro, edicion y eliminacion de departamentos",
+  "SESIS_CODIGO": "SG",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Opcion"
+},
+{
+  "_id": "USU",
+  "SEOPC_MODULO": "Seguridad",
+  "SEOPC_OPERAC": "Consulta",
+  "SEOPC_ACTIVO": true,
+  "SEOPC_NOMBRE": "Usuarios",
+  "SEOPC_DESCRI": "Consulta de usuarios del sistema",
+  "SESIS_CODIGO": "SG",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Opcion"
+}
+]

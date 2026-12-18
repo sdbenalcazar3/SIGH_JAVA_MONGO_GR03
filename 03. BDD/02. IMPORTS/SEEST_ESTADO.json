@@ -1,0 +1,14 @@
+[
+{
+  "_id": "A",
+  "SEEST_NOMBRE": "Activo",
+  "SEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Estado"
+},
+{
+  "_id": "I",
+  "SEEST_NOMBRE": "Inactivo",
+  "SEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Estado"
+}
+]

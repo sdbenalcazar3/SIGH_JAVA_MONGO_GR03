@@ -1,0 +1,18 @@
+[
+{
+  "_id": "ADM",
+  "SEPER_NOMBRE": "Administrador",
+  "SEPER_ACTIVO": true,
+  "SEPER_DESCRI": "Administracion del SIGH",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Perfil"
+},
+{
+  "_id": "ENF",
+  "SEPER_NOMBRE": "Enfermeria",
+  "SEPER_ACTIVO": true,
+  "SEPER_DESCRI": "Personal de enfermeria",
+  "SEEST_CODIGO": "A",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Perfil"
+}
+]

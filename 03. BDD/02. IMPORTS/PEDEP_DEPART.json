@@ -1,0 +1,32 @@
+[
+{
+  "_id": "D01",
+  "PEDEP_NOMBRE": "Administracion",
+  "PEDEP_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Departamento"
+},
+{
+  "_id": "D02",
+  "PEDEP_NOMBRE": "Emergencia",
+  "PEDEP_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Departamento"
+},
+{
+  "_id": "D03",
+  "PEDEP_NOMBRE": "Consulta Externa",
+  "PEDEP_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Departamento"
+},
+{
+  "_id": "D04",
+  "PEDEP_NOMBRE": "Laboratorio Clinico",
+  "PEDEP_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Departamento"
+},
+{
+  "_id": "D05",
+  "PEDEP_NOMBRE": "Farmacia",
+  "PEDEP_ACTIVO": false,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Departamento"
+}
+]

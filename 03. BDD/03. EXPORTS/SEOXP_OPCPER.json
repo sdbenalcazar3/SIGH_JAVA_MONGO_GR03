@@ -1,0 +1,38 @@
+[
+{
+  "_id": "OP0001",
+  "SEOXP_AMBITO": "Consulta de usuarios",
+  "SEOXP_VIGENT": true,
+  "SEOXP_DESDE": {
+    "$date": "2026-12-15T13:16:01.977Z"
+  },
+  "SEPER_CODIGO": "ADM",
+  "SEOPC_CODIGO": "USU",
+  "SEUSU_CODIGO": "U00001",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.OpcPer"
+},
+{
+  "_id": "OP0002",
+  "SEOXP_AMBITO": "Consulta de agenda",
+  "SEOXP_VIGENT": true,
+  "SEOXP_DESDE": {
+    "$date": "2026-12-15T13:16:01.977Z"
+  },
+  "SEPER_CODIGO": "ENF",
+  "SEOPC_CODIGO": "AGE",
+  "SEUSU_CODIGO": "U00001",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.OpcPer"
+},
+{
+  "_id": "OPL001",
+  "SEOXP_AMBITO": "Mantenimiento de departamentos desde el login",
+  "SEOXP_VIGENT": true,
+  "SEOXP_DESDE": {
+    "$date": "2026-12-15T13:16:01.977Z"
+  },
+  "SEPER_CODIGO": "ADM",
+  "SEOPC_CODIGO": "DEP",
+  "SEUSU_CODIGO": "U00001",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.OpcPer"
+}
+]

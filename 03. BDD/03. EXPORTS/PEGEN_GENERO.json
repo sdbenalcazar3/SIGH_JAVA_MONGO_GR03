@@ -1,0 +1,14 @@
+[
+{
+  "_id": "F",
+  "PEGEN_NOMBRE": "Femenino",
+  "PEGEN_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Genero"
+},
+{
+  "_id": "M",
+  "PEGEN_NOMBRE": "Masculino",
+  "PEGEN_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Genero"
+}
+]

@@ -1,0 +1,26 @@
+[
+{
+  "_id": "C",
+  "PEEST_NOMBRE": "Casado",
+  "PEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.EstadoCivil"
+},
+{
+  "_id": "D",
+  "PEEST_NOMBRE": "Divorciado",
+  "PEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.EstadoCivil"
+},
+{
+  "_id": "S",
+  "PEEST_NOMBRE": "Soltero",
+  "PEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.EstadoCivil"
+},
+{
+  "_id": "V",
+  "PEEST_NOMBRE": "Viudo",
+  "PEEST_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.EstadoCivil"
+}
+]

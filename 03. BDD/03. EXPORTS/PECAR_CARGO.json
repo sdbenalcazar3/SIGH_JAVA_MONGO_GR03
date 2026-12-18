@@ -1,0 +1,20 @@
+[
+{
+  "_id": "C01",
+  "PECAR_NOMBRE": "Analista de sistemas",
+  "PECAR_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Cargo"
+},
+{
+  "_id": "C02",
+  "PECAR_NOMBRE": "Enfermera",
+  "PECAR_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Cargo"
+},
+{
+  "_id": "C03",
+  "PECAR_NOMBRE": "Medico general",
+  "PECAR_ACTIVO": true,
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.Cargo"
+}
+]

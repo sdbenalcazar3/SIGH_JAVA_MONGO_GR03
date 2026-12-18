@@ -1,0 +1,26 @@
+[
+{
+  "_id": "UP0001",
+  "SEUXP_DESDE": {
+    "$date": "2026-12-15T13:16:01.977Z"
+  },
+  "SEUXP_AMBITO": "Asignacion inicial",
+  "SEUXP_VIGENT": true,
+  "SEUSU_CODIGO": "U00001",
+  "SEPER_CODIGO": "ADM",
+  "SEUSU_CODIGO_ASIGNA": "U00001",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.UsuPer"
+},
+{
+  "_id": "UP0002",
+  "SEUXP_DESDE": {
+    "$date": "2026-12-15T13:16:01.977Z"
+  },
+  "SEUXP_AMBITO": "Turno de emergencia",
+  "SEUXP_VIGENT": true,
+  "SEUSU_CODIGO": "U00002",
+  "SEPER_CODIGO": "ENF",
+  "SEUSU_CODIGO_ASIGNA": "U00001",
+  "_class": "edu.ec.monster.MONGODB_JAVA_GR03.modelo.UsuPer"
+}
+]
